@@ -131,11 +131,6 @@ export default function Home() {
     // setLoadingPrompt(null); // clear loading state
   }
 
-  const [contactForm, setContactForm] = useState({name: '', email: '', message: ''});
-
-  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setContactForm({...contactForm, [e.target.name]: e.target.value });
-  }
 
   const promptResponses: Record<string, { lead: string; body?: JSX.Element }> = {
     "Who are you?": {

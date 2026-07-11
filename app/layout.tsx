@@ -17,7 +17,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable} text-white`}>
-        {/* global background gradient */}
         <div className="fixed inset-0 -z-20 bg-gradient-to-b from-zinc-950 via-zinc-900 to-zinc-950" />
 
         {/* soft blur bubbles like ChatGPT */}
