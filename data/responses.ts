@@ -1,5 +1,3 @@
-import { ins } from "framer-motion/client";
-
 export const resumeData = {
     message: "You can download my resume or view the preview below.",
     image: "/resume-preview.jpg",
@@ -52,9 +50,9 @@ export const profileData = {
   name: "Abhiraj Chaudhary",
   avatar: "/images/abhiraj.jpg", // put your image in public/images
   headline: "Software Engineer | AI, XR, and Full-Stack Development | Cloud & Scalable Systems",
-  location: "Tempe, Arizona",
+  location: "Springfield, Missouri",
   bioBullets: [
-  "B.S. Computer Science, Arizona State University (GPA 4.0), graduating 2025",
+  "B.S. Computer Science, Arizona State University (GPA 4.0), graduated 2025",
   "Skilled in Python, JavaScript, C++, C#, TypeScript, and Flutter",
   "Builds scalable full-stack apps with React, Angular, Node.js, Django, Flask, Spring Boot, and GraphQL",
   "Experienced with AWS, PostgreSQL, MongoDB, and cloud architectures for secure, high-performance applications",
