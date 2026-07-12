@@ -61,13 +61,20 @@ All profile content (name, location, headline, bio bullets, fun facts) lives in 
 
 Tech stack categories are in `techStackData`. Social links are in `contactData.links`.
 
+## SEO
+
+All SEO lives in `app/layout.tsx`:
+- **Schema.org JSON-LD** — `@graph` with `Person` + `WebSite` types. Inject via `<script type="application/ld+json">` in `<head>`. Update when job title, employer, or skills change.
+- **OpenGraph + Twitter card** — meta tags for rich link previews. OG image is `/public/preview.jpg` (1200×630).
+- **Sitemap** — `app/sitemap.ts` → auto-generates `/sitemap.xml`
+- **Robots** — `app/robots.ts` → auto-generates `/robots.txt`
+
+Note: the site is client-rendered so Google sees little body text. The JSON-LD in `<head>` is the primary signal for name-based search ("Abhiraj Chaudhary").
+
 ## Known issues (as of 2026-07-11)
 
-- `profileData.location` is `"Tempe, Arizona"` — should be `"Springfield, Illinois"`
-- `profileData.bioBullets` still says "graduating 2025" — already graduated
 - 6 console errors on `/projects` page (source not yet diagnosed)
-- No Download Resume CTA on the landing page — resume download is only accessible via the "What's your resume?" prompt
-- `data/responses.ts` line 1 has a stale import: `import { ins } from "framer-motion/client"` — unused, causes lint warning
+- No Download Resume CTA on the landing page — resume download only accessible via "What's your resume?" prompt
 - `data/responses.ts` → `projectsData` is legacy/unused (superseded by `data/projects.ts`)
 - `data/about.ts` gallery items all point to `/images/abhiraj.jpg` — placeholders not updated
 
